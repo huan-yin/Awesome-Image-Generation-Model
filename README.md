@@ -149,8 +149,10 @@ This repository collects major open-source image generation models from 2022 to 
 | Iris-3B     | 2026-10-09                                   | 3 B                                 | Speridlabs                                           | [HuggingFace](https://huggingface.co/speridlabs/iris-3b)     | [arXiv](https://arxiv.org/pdf/2610.09450)               | 
 | FLUX 3 Image Klein | 2026-10-15                                   | 5.6 B                                       | Black Forest Labs                            | [HuggingFace](https://huggingface.co/black-forest-labs/flux-3-image-klein) | [Blog](https://bfl.ai/blog/flux-3-image-klein) |
 | MOSS-Image         | 2026-10-16                                   | 5 B                                       |  MOSI Intelligence                             | [HuggingFace](https://huggingface.co/OpenMOSS-Team/MOSS-Image-Base) | [arXiv](https://arxiv.org/pdf/2610.23374) |
+| MiniMax‑H3‑Image   | 2026‑11‑10                                   | 33.1 B                               | MiniMax                                                      | [HuggingFace](https://huggingface.co/MiniMaxAI/MiniMax-H3-Image) | None                    |
+| Imago           | 2026‑12‑11                                   | 2 B、4 B、6 B、8 B      | Shi‑Labs                                                     | [HuggingFace](https://huggingface.co/shi-labs/Imago-6B)       | [arXiv](https://arxiv.org/pdf/2612.16496)                    |
+| Ideogram-4.6-dev   | 2026‑12‑12                                   | 9.3 B                                | Ideogram                                                     | [GitHub](https://github.com/ideogram-oss/ideogram4.6) / [HuggingFace](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | [Blog](https://ideogram.ai/models/4.6-dev/)                    |
 ---
-
 ## License
 
 This repository is for informational purposes only. Each model has its own license — please refer to the respective open-source links for license details.
